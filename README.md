@@ -5,7 +5,7 @@ Currently at Inmagine (123RF) on LLM review pipelines over AWS Bedrock, across d
 Mostly TypeScript, Node.js, Python and AWS now — after three years of PHP.
 
 **In production:** 
-[riverlevel](https://riverlevel.netlify.app/stations) — live water levels for every JPS station in Selangor 
-[simpanresit.com](https://simpanresit.com/) — AI receipt scanning for Malaysian tax relief
+- [riverlevel](https://riverlevel.netlify.app/stations) — live water levels for every JPS station in Selangor 
+- [simpanresit.com](https://simpanresit.com/) — AI receipt scanning for Malaysian tax relief
 
 **Elsewhere:** [portfolio](https://github.com/luqman-haqeem/portfolio) · [LinkedIn](https://linkedin.com/in/luqman-haqeem-7713991b8)
