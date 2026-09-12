@@ -1,18 +1,36 @@
-# 💫 About Me:
-### Hi there 👋, my name is Luqman Haqeem
+# Luqman Haqeem
 
-I'm a Software Engineer based in Hulu Langat, Selangor, Malaysia, with a strong dedication to programming and a keen eye for detail. I love exploring new technologies and constantly expanding my skill set. PHP is my go-to language, and I feel most comfortable using CodeIgniter as my preferred framework. However, I've also worked on several projects using Laravel. I'm enthusiastic about collaborating on innovative projects and delivering high-quality solutions.
+**Backend-focused full-stack developer, Malaysia.**
 
+I build the parts you don't see — queues, workers, pipelines and APIs that keep working when traffic spikes.
 
-~~🔭 I’m currently working on  [this page](https://waterlvl.online/stations).~~
+Right now I'm at **Inmagine (123RF)**, building LLM review pipelines on AWS Bedrock across datasets of 10M+ records. Three review pipelines replaced human queues that contributors were waiting behind: new-contributor review went from over a week to under a day. I led the model migration that made leaving them running affordable — roughly 3× cheaper, with ~30% more throughput.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/luqman-haqeem-7713991b8) 
+Before that: backend and AWS infrastructure at Cheil Malaysia, and three years at Cloone leading project teams of four to six.
 
-# 💻 Tech Stack:
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=luqman-haqeem&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=luqman-haqeem&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### What I reach for now
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| | |
+| --- | --- |
+| **TypeScript / Node.js** | what I start new things in |
+| **Python / FastAPI** | where the AI work lives |
+| **AWS** | SQS, ECS, Lambda, API Gateway, Bedrock, S3, CloudFront, SES |
+| **Data** | PostgreSQL, MySQL, Redis |
+| **Delivery** | Docker, GitHub Actions, Cloudflare Workers |
+
+### Fluent, but not my first pick anymore
+
+**PHP · Laravel · CodeIgniter 3 and 4** — three years and a few hundred commits. I'd be productive in it tomorrow, I just don't reach for it when starting something new. Nothing against it; my stack moved.
+
+### Things I've built
+
+- **[water-level](https://github.com/luqman-haqeem/water-level)** — live water levels for every JPS station in Selangor, with camera feeds, danger-level push alerts and offline support. Rewritten three times in four years: Laravel on Render, then Next.js, now Vite + TanStack Router on a reactive Convex backend. 280+ commits. → **[riverlevel.netlify.app](https://riverlevel.netlify.app/stations)**
+- **[career-agent](https://github.com/luqman-haqeem/career-agent)** — a private Telegram bot that turns real experience into structured CV points and writes tailored résumés, with a hard rule that it never invents experience I don't have. Metrics carry provenance; gaps get flagged, not faked. Auto-apply is deliberately left out.
+- **[Simpan Resit](https://simpanresit.com/)** — AI receipt scanning for Malaysian income tax relief. Reads a photo and suggests the right relief category.
+- **[portfolio](https://github.com/luqman-haqeem/portfolio)** — my career rendered as a distributed trace: companies as parent spans, the systems built inside them as children, positioned by real dates.
+
+### Elsewhere
+
+[LinkedIn](https://linkedin.com/in/luqman-haqeem-7713991b8) · [Professional Scrum Master I](https://www.credly.com/badges/42404e0f-f91e-4fec-b9bf-621783f7b79a/public_url) (verified)
+
+Reachable through LinkedIn — I keep my email and phone off public pages on purpose.
