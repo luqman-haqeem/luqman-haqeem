@@ -4,8 +4,8 @@ Currently at Inmagine (123RF) on LLM review pipelines over AWS Bedrock, across d
 
 Mostly TypeScript, Node.js, Python and AWS now — after three years of PHP.
 
-**In production:** [riverlevel](https://riverlevel.netlify.app/stations) — live water levels for every JPS station in Selangor · [simpanresit.com](https://simpanresit.com/) — AI receipt scanning for Malaysian tax relief
+**In production:** 
+[riverlevel](https://riverlevel.netlify.app/stations) — live water levels for every JPS station in Selangor 
+[simpanresit.com](https://simpanresit.com/) — AI receipt scanning for Malaysian tax relief
 
-**Elsewhere:** [portfolio](https://github.com/luqman-haqeem/portfolio) · [LinkedIn](https://linkedin.com/in/luqman-haqeem-7713991b8) · [Professional Scrum Master I](https://www.credly.com/badges/42404e0f-f91e-4fec-b9bf-621783f7b79a/public_url)
-
-No email or phone here on purpose — LinkedIn reaches me.
+**Elsewhere:** [portfolio](https://github.com/luqman-haqeem/portfolio) · [LinkedIn](https://linkedin.com/in/luqman-haqeem-7713991b8)
